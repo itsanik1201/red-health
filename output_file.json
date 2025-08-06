@@ -1,0 +1,20 @@
+{
+  "allocations": [
+    {
+      "id": "A1",
+      "assignedDiscount": 3612,
+      "justification": "Allocation based on high performance"
+    },
+    {
+      "id": "A2",
+      "assignedDiscount": 2555,
+      "justification": "Allocation based on new team member, moderate target achievement"
+    },
+    {
+      "id": "A3",
+      "assignedDiscount": 3833,
+      "justification": "Allocation based on high performance, long-term contribution, excellent target achievement, high client responsibility"
+    }
+  ],
+  "remaining_kitty": 0
+}
